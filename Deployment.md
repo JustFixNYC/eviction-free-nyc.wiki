@@ -8,8 +8,8 @@ The front-end is deployed by Netlify when a deployment's respective branch is pu
 
 The following pages show the status of these deploys:
 
-* [Netlify demo site deploy status](https://app.netlify.com/sites/demo-efnyc/deploys)
-* [Netlify production site deploy status](https://app.netlify.com/sites/efnyc/deploys)
+* [Netlify development instance deploy status](https://app.netlify.com/sites/demo-efnyc/deploys)
+* [Netlify production instance deploy status](https://app.netlify.com/sites/efnyc/deploys)
 
 ## Deploying to development
 
