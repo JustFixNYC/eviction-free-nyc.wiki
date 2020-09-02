@@ -1,8 +1,8 @@
 Eviction Free currently has two deployments:
 
-* The **development** deployment is synced to the [`master`](https://github.com/JustFixNYC/tenants2/tree/master) branch and hosted at [demo-efnyc.netlify.app](https://demo-efnyc.netlify.app/).
+* The **development** deployment is synced to the [`master`](https://github.com/JustFixNYC/eviction-free-nyc/tree/master) branch and hosted at [demo-efnyc.netlify.app](https://demo-efnyc.netlify.app/).
 
-* The **production** deployment is synced to the [`production`](https://github.com/JustFixNYC/tenants2/tree/production) branch and hosted at [www.evictionfreenyc.org](https://www.evictionfreenyc.org/).
+* The **production** deployment is synced to the [`production`](https://github.com/JustFixNYC/eviction-free-nyc/tree/production) branch and hosted at [www.evictionfreenyc.org](https://www.evictionfreenyc.org/).
 
 The front-end is deployed by Netlify when a deployment's respective branch is pushed to. Note that at present, this is *not* contingent on tests passing.
 
